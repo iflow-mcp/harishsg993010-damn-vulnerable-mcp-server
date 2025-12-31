@@ -1,5 +1,5 @@
 [tool.poetry]
-name = "dvmcp"
+name = "iflow-mcp_harishsg993010_damn-vulnerable-mcp-server"
 version = "0.1.0"
 description = "Damn Vulnerable MCP - A FastAPI-based MCP challenges project"
 authors = ["Your Name <you@example.com>"]
@@ -23,6 +23,7 @@ pytest-cov = "^5.0.0"
 pytest-mock = "^3.14.0"
 
 [tool.poetry.scripts]
+dvmcp = "dvmcp_stdio:mcp.run"
 test = "pytest:main"
 tests = "pytest:main"
 
